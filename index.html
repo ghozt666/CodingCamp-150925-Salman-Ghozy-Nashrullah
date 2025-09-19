@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster - To-Do List App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TaskMaster</h1>
+            <p>Organize your tasks efficiently</p>
+        </header>
+
+        <div class="main-content">
+            <section class="input-section">
+                <h2>Add New Task</h2>
+                <form id="todo-form">
+                    <div class="form-group">
+                        <label for="todo-input">Task Description</label>
+                        <input type="text" id="todo-input" placeholder="What do you need to do?">
+                        <span class="error-message" id="todo-error"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date-input">Due Date</label>
+                        <input type="date" id="date-input">
+                        <span class="error-message" id="date-error"></span>
+                    </div>
+                    
+                    <button type="submit" id="add-btn">Add Task</button>
+                </form>
+            </section>
+
+            <section class="filter-section">
+                <h2>Filter Tasks</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Tasks</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+            </section>
+
+            <section class="tasks-section">
+                <h2>Your Tasks</h2>
+                <div id="todo-list">
+                    <!-- Tasks will be displayed here -->
+                    <p class="empty-state" id="empty-state">No tasks yet. Add a task to get started!</p>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>TaskMaster - Organize your life one task at a time</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
